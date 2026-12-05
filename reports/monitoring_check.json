@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scored_before": 10398.0,
+  "scored_after": 10423.0,
+  "stored_results": 10579,
+  "dashboards": {
+    "scoring": "1 \u00b7 Scoring",
+    "writing": "2 \u00b7 PostgreSQL writer",
+    "system": "3 \u00b7 System (Docker Linux)",
+    "business": "4 \u00b7 Business filters"
+  },
+  "prometheus_jobs": [
+    "node",
+    "scorer",
+    "writer"
+  ],
+  "alert_rules": [
+    "stream-stopped",
+    "fraud-high"
+  ],
+  "sql_panels": "Executed through Grafana PostgreSQL datasource with state/merchant filters"
+}

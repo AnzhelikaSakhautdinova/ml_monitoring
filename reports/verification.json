@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "unit_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "monitoring": {
+    "passed": true,
+    "scored_before": 10398.0,
+    "scored_after": 10423.0,
+    "stored_results": 10579,
+    "dashboards": {
+      "scoring": "1 · Scoring",
+      "writing": "2 · PostgreSQL writer",
+      "system": "3 · System (Docker Linux)",
+      "business": "4 · Business filters"
+    },
+    "prometheus_jobs": [
+      "node",
+      "scorer",
+      "writer"
+    ],
+    "alert_rules": [
+      "stream-stopped",
+      "fraud-high"
+    ],
+    "sql_panels": "Executed through Grafana PostgreSQL datasource with state/merchant filters"
+  },
+  "alerts_fired_and_recovered": true,
+  "scorer_restart_count": 0,
+  "model_versions": [
+    "2020-03-e08c48661a7f",
+    "2020-04-e67215834520",
+    "2020-05-3534b037abf9",
+    "2020-07-55aadcae396c"
+  ],
+  "model_markers_in_prometheus_history": true,
+  "ui_filters_checked": {
+    "us_state": "TX",
+    "merch": "fraud_Stokes, Christiansen and Sipes"
+  },
+  "limitations": [
+    "Node Exporter describes Docker Linux, not physical macOS",
+    "Synthetic replay is demonstration traffic, not real transactions",
+    "Public GitHub publication and remote CI have not been performed"
+  ]
+}

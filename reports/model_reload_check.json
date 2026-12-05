@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "loads": [
+    {
+      "metric": {
+        "__name__": "fraud_model_loads_total",
+        "instance": "scorer:9101",
+        "job": "scorer",
+        "version": "2020-03-e08c48661a7f"
+      },
+      "value": [
+        1796481490.502,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "fraud_model_loads_total",
+        "instance": "scorer:9101",
+        "job": "scorer",
+        "version": "2020-04-e67215834520"
+      },
+      "value": [
+        1796481490.502,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "fraud_model_loads_total",
+        "instance": "scorer:9101",
+        "job": "scorer",
+        "version": "2020-05-3534b037abf9"
+      },
+      "value": [
+        1796481490.502,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "fraud_model_loads_total",
+        "instance": "scorer:9101",
+        "job": "scorer",
+        "version": "2020-07-55aadcae396c"
+      },
+      "value": [
+        1796481490.502,
+        "1"
+      ]
+    }
+  ],
+  "scorer_process_start": 1796478571.72,
+  "annotation_versions": [
+    "2020-03-e08c48661a7f",
+    "2020-04-e67215834520",
+    "2020-05-3534b037abf9",
+    "2020-07-55aadcae396c"
+  ]
+}

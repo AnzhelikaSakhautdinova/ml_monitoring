@@ -1,0 +1,70 @@
+{
+  "stream_stopped": {
+    "state": "firing",
+    "name": "No transactions for 45 seconds",
+    "query": "time() - fraud_last_processed_timestamp > bool 45",
+    "duration": 10,
+    "activeAt": "2026-12-05T14:33:10Z",
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "No transactions for 45 seconds",
+          "grafana_folder": "Fraud monitoring",
+          "instance": "scorer:9101",
+          "job": "scorer"
+        },
+        "annotations": {},
+        "state": "Alerting",
+        "activeAt": "2026-12-05T14:33:10Z",
+        "value": "1e+00"
+      }
+    ],
+    "totals": {
+      "alerting": 1
+    },
+    "totalsFiltered": {
+      "alerting": 1
+    },
+    "uid": "stream-stopped",
+    "folderUid": "fg6d2fsuxzuv4e",
+    "health": "ok",
+    "type": "alerting",
+    "lastEvaluation": "2026-12-05T14:33:10Z",
+    "evaluationTime": 5.007957803
+  },
+  "fraud_high": {
+    "state": "firing",
+    "name": "Fraud fraction over 20 percent",
+    "query": "(rate(fraud_flagged_total[30s]) / clamp_min(rate(fraud_processed_total[30s]),0.001)) > bool 0.2",
+    "duration": 10,
+    "activeAt": "2026-12-05T14:33:50Z",
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "Fraud fraction over 20 percent",
+          "grafana_folder": "Fraud monitoring",
+          "instance": "scorer:9101",
+          "job": "scorer"
+        },
+        "annotations": {},
+        "state": "Alerting",
+        "activeAt": "2026-12-05T14:33:50Z",
+        "value": "1e+00"
+      }
+    ],
+    "totals": {
+      "alerting": 1
+    },
+    "totalsFiltered": {
+      "alerting": 1
+    },
+    "uid": "fraud-high",
+    "folderUid": "fg6d2fsuxzuv4e",
+    "health": "ok",
+    "type": "alerting",
+    "lastEvaluation": "2026-12-05T14:33:50Z",
+    "evaluationTime": 0.001752638
+  },
+  "passed": true,
+  "ordinary_stream_restored": true
+}
